@@ -11,7 +11,7 @@ schoolYear = None  # yyyy/yyyy or None for current
 startDate = "22.09.2026" # In dd.mm.yy
 endDate = "28.09.2026" # In dd.mm.yy
 
-# Your klass
+# Your class
 klass = ""
 
 # List of subjects. If empty all subjects
